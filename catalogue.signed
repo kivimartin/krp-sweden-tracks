@@ -1,0 +1,481 @@
+dOdXHIVhL8JTOiFuFEx5eD+FhNRQBUZP62Sop337wkHTW9BzHs27F0CnUinROgwValAjWkDyJ+DpR+yxQqOuAw==
+{
+ "app": {
+  "version": "1.0.0",
+  "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/KRP-Tracks.exe",
+  "sha256": "3064a18a769386b90eb24846fc49c5d5618f3268bc05fc489e1b1afe89dfac25",
+  "size": 10351104
+ },
+ "tracks": [
+  {
+   "id": "arnemossen-kartbana",
+   "name": "Arnemossen kartbana",
+   "place": "Arnemossen, Götene kommun",
+   "length": 465.9,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/arnemossen-kartbana.zip",
+   "sha256": "8f134ef061be096dde86e191ad836e3fb4252dce95555cf254c798c10a2c3042",
+   "size": 1853529
+  },
+  {
+   "id": "asum-ring",
+   "name": "Åsum ring",
+   "place": "Kristianstad, Kristianstads kommun",
+   "length": 1248.8,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/asum-ring.zip",
+   "sha256": "6a367c48a2371a9b19c4e800be020e7a7741159a09345e6ffc008ce875be08b8",
+   "size": 4826761
+  },
+  {
+   "id": "bergringen",
+   "name": "Bergringen",
+   "place": "Svenstavik, Bergs kommun",
+   "length": 937.5,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/bergringen.zip",
+   "sha256": "e692543ad24739d2104ae6d40df9758dc7acc64d8bfcf38c0b08f7cb0f204a93",
+   "size": 3592549
+  },
+  {
+   "id": "blakulla-gokart",
+   "name": "Blåkulla Gokart",
+   "place": "Laholm, Laholms kommun",
+   "length": 720.2,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/blakulla-gokart.zip",
+   "sha256": "75744837e4cea33b882957e0a6ab1eb1ef7963b1c2e67e7089d63db75057acf0",
+   "size": 2890086
+  },
+  {
+   "id": "bolse-kartbana",
+   "name": "Bölse kartbana",
+   "place": "Bölse, Falkenbergs kommun",
+   "length": 302.2,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/bolse-kartbana.zip",
+   "sha256": "b91fd63c1b581f328bfffaf9e5e80c3b584573c6d0935d3919beca4077eec5d8",
+   "size": 1355130
+  },
+  {
+   "id": "bredviksbanan",
+   "name": "Bredviksbanan",
+   "place": "Tösse, Åmåls kommun",
+   "length": 565.8,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/bredviksbanan.zip",
+   "sha256": "5b6b79a89e0fc690e2f6ba7db82e78580132dd4d30d7f3de8f911623d58de968",
+   "size": 2273667
+  },
+  {
+   "id": "enkoping-kartbana",
+   "name": "Enköping kartbana",
+   "place": "Enköping, Enköpings kommun",
+   "length": 767.4,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/enkoping-kartbana.zip",
+   "sha256": "4de7d5e0065ef6ea66b4e5b722810e04a226cc94ec6521ee2878c59b69da8ef3",
+   "size": 3073050
+  },
+  {
+   "id": "fabodarna-kartbana",
+   "name": "Fäbodarna kartbana",
+   "place": "Fäbodarna, Skellefteå kommun",
+   "length": 809.7,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/fabodarna-kartbana.zip",
+   "sha256": "678c6c72563b57e4adac2ebfd9fb12ec9b1a9c693a2a1cce9e46b5a745cb0331",
+   "size": 3230325
+  },
+  {
+   "id": "fallet-kartbana",
+   "name": "Fallet kartbana",
+   "place": "Fallet, Kristinehamns kommun",
+   "length": 836.3,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/fallet-kartbana.zip",
+   "sha256": "db69b7001d8fcf97e7c34b2ad332e2de19a76d8143bbf81d4a5436818ff16e88",
+   "size": 3257479
+  },
+  {
+   "id": "furumon-kartbana",
+   "name": "Furumon kartbana",
+   "place": "Furumon, Skara kommun",
+   "length": 300.1,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/furumon-kartbana.zip",
+   "sha256": "a0b2618e8ba70cc5d21f29519c9beec3dcfa25a41617b4c405b0422d680110b4",
+   "size": 1407898
+  },
+  {
+   "id": "getterum-kartbana",
+   "name": "Getterum kartbana",
+   "place": "Getterum, Borgholms kommun",
+   "length": 364.3,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/getterum-kartbana.zip",
+   "sha256": "e79a1f9c58c9fbd6e3d6dab870262393624b3b23b7a77243b8fff7991d9f2764",
+   "size": 1723363
+  },
+  {
+   "id": "glabo-gokart-paintball",
+   "name": "Glabo Gokart & Paintball",
+   "place": "Bocketorp, Borgholms kommun",
+   "length": 363.9,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/glabo-gokart-paintball.zip",
+   "sha256": "d12de687dc53185366976ea34e881c269ba95bb92f23d04d3aeb2bd49fd21345",
+   "size": 1677114
+  },
+  {
+   "id": "goteborgs-gokartcenter",
+   "name": "Göteborgs Gokartcenter",
+   "place": "Göteborg, Göteborgs Stad",
+   "length": 998.3,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/goteborgs-gokartcenter.zip",
+   "sha256": "9234f55a5426831e3821885255da242afa3b00ce9721b675ff7d0abbd0752ab3",
+   "size": 3627223
+  },
+  {
+   "id": "grangesberg-vastra-kartbana",
+   "name": "Grängesberg västra kartbana",
+   "place": "Grängesberg västra, Ludvika kommun",
+   "length": 637.5,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/grangesberg-vastra-kartbana.zip",
+   "sha256": "1589692755880d555c428e910c7cf8ea9a3a8fa68c45b83b3321b2cd590eebf9",
+   "size": 2673410
+  },
+  {
+   "id": "hagaslatt-karting-vaxjo-hyrkart",
+   "name": "Hagaslätt Karting / Växjö Hyrkart",
+   "place": "Hovmantorp, Lessebo kommun",
+   "length": 826.0,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/hagaslatt-karting-vaxjo-hyrkart.zip",
+   "sha256": "59967f7430e314a5377ddd27deb3da820d2d35e8a314febfdc662fabc91ff2ac",
+   "size": 3272530
+  },
+  {
+   "id": "hallan-kartbana",
+   "name": "Hällan kartbana",
+   "place": "Hällan, Umeå kommun",
+   "length": 1209.7,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/hallan-kartbana.zip",
+   "sha256": "e2f4463797269b6774393098b827dcc7f8854cad27bbbceb8775c5b075108653",
+   "size": 4687556
+  },
+  {
+   "id": "jarfalla-gokartbana",
+   "name": "Järfälla gokartbana",
+   "place": "Villastaden, Järfälla kommun",
+   "length": 833.3,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/jarfalla-gokartbana.zip",
+   "sha256": "df5aa74ee6ffe48af3275f6123befcb1672c71fc683f14f8ea2dd938db5ad19e",
+   "size": 3195919
+  },
+  {
+   "id": "jonkoping-kartbana",
+   "name": "Jönköping kartbana",
+   "place": "Jönköping, Jönköpings kommun",
+   "length": 1001.9,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/jonkoping-kartbana.zip",
+   "sha256": "98da13b84f9062e0c320b8553b2b1c91abce3586d266e5533f2982faf70474c0",
+   "size": 3684610
+  },
+  {
+   "id": "karlskrona-kartbana",
+   "name": "Karlskrona kartbana",
+   "place": "Karlskrona, Karlskrona kommun",
+   "length": 593.9,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/karlskrona-kartbana.zip",
+   "sha256": "f2281b8553d50f011c991c1591f228c32fe6094636f5d1c469658618e38a9fae",
+   "size": 2321838
+  },
+  {
+   "id": "kart-ring-klippan",
+   "name": "Kart Ring Klippan",
+   "place": "Östra Ljungby, Klippans kommun",
+   "length": 993.4,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/kart-ring-klippan.zip",
+   "sha256": "4b0b7d3104dd7762c6273c7ee11844f147d97ab1e6d85f6def66d40f74629845",
+   "size": 3705207
+  },
+  {
+   "id": "kiruna-kartbana",
+   "name": "Kiruna kartbana",
+   "place": "Kiruna kommun",
+   "length": 1033.1,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/kiruna-kartbana.zip",
+   "sha256": "8199ada5cf708b0f3620dd2075f10101edc3deeb9105d46fd22563ac07239bcf",
+   "size": 3898224
+  },
+  {
+   "id": "knosta-kartbana",
+   "name": "Knösta kartbana",
+   "place": "Knösta, Hudiksvalls kommun",
+   "length": 512.3,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/knosta-kartbana.zip",
+   "sha256": "c084be72311e8f78321f0738dc7b377e1e807e9bd7705dec2f384efa48b8d437",
+   "size": 2180038
+  },
+  {
+   "id": "koppslagardarna-kartbana",
+   "name": "Koppslagårdarna kartbana",
+   "place": "Koppslagårdarna, Borlänge kommun",
+   "length": 455.3,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/koppslagardarna-kartbana.zip",
+   "sha256": "d4142e574c60e70ac60ea025d3fb3fca3ea62feb083be0be8fd3d071bce6b7f0",
+   "size": 1863005
+  },
+  {
+   "id": "lockarps-gocartsbana",
+   "name": "Lockarps gocartsbana",
+   "place": "Oxie, Malmö kommun",
+   "length": 1207.1,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/lockarps-gocartsbana.zip",
+   "sha256": "c07c3cf22bc0157d7edcaf628c808ff2f2f87e13f80df5f47bebe00313e7ffda",
+   "size": 4449310
+  },
+  {
+   "id": "lovsjo-kartbana",
+   "name": "Lovsjö kartbana",
+   "place": "Lovsjö, Jönköpings kommun",
+   "length": 714.3,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/lovsjo-kartbana.zip",
+   "sha256": "336bcf228d9857eb453a8b495716fba211b5aebc31af01f651174eada97cce4a",
+   "size": 2491019
+  },
+  {
+   "id": "lulea-kartbana",
+   "name": "Luleå kartbana",
+   "place": "Luleå, Luleå kommun",
+   "length": 681.4,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/lulea-kartbana.zip",
+   "sha256": "75f155cf8429e0133aa9e981b5288b5f43a760fe6b67763984ddddfc2d6cb3b1",
+   "size": 2799753
+  },
+  {
+   "id": "malsta-kartbana",
+   "name": "Malsta kartbana",
+   "place": "Malsta, Norrtälje kommun",
+   "length": 434.6,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/malsta-kartbana.zip",
+   "sha256": "0ec9dbd57c7ce0c5c1e3a966eba5d7bbc96e0f9a499298008ba9825f77dba962",
+   "size": 1904258
+  },
+  {
+   "id": "mora-hyrkart",
+   "name": "Mora hyrkart",
+   "place": "Mora, Mora kommun",
+   "length": 832.2,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/mora-hyrkart.zip",
+   "sha256": "553fbbe4792a867786d701758f0367540bf677abcdc8126cef6a0d84cfcfbfb1",
+   "size": 3251172
+  },
+  {
+   "id": "norra-stenarmen-kartbana",
+   "name": "Norra Stenarmen kartbana",
+   "place": "Norra Stenarmen, Piteå kommun",
+   "length": 498.6,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/norra-stenarmen-kartbana.zip",
+   "sha256": "45db32926db080d67289a41846ab13e0ac06f234954cf176e6c8de0d127a9328",
+   "size": 2114347
+  },
+  {
+   "id": "orebro-kartbana",
+   "name": "Örebro kartbana",
+   "place": "Örebro, Örebro kommun",
+   "length": 725.3,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/orebro-kartbana.zip",
+   "sha256": "ae9a5bd29defd9dee6012cc80fb4c3a47629f932e2fcb97cd9e1888525580f6c",
+   "size": 2945743
+  },
+  {
+   "id": "orebro-kartbana-orebro",
+   "name": "Örebro kartbana",
+   "place": "Örebro, Örebro kommun",
+   "length": 294.8,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/orebro-kartbana-orebro.zip",
+   "sha256": "b2c343d7a61ba7c480a04eea3f2b64644607caed050fe421431d12f68e840370",
+   "size": 1231484
+  },
+  {
+   "id": "os-we-ring-gokartstadion",
+   "name": "Ös-We Ring Gokartstadion",
+   "place": "Gullbacken, Sigtuna kommun",
+   "length": 658.1,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/os-we-ring-gokartstadion.zip",
+   "sha256": "ef3cd9db940aad914c14679f15256ea3a8d5a62e76afd5dc76e75f610b4788c0",
+   "size": 2631531
+  },
+  {
+   "id": "rattviks-gokartbana",
+   "name": "Rättviks gokartbana",
+   "place": "Rättvik, Rättviks kommun",
+   "length": 1212.1,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/rattviks-gokartbana.zip",
+   "sha256": "ad3647e6d2242358bd44d04534b10cec28fd8e3a8b857095e5d3a6e66f955214",
+   "size": 4620955
+  },
+  {
+   "id": "rorken",
+   "name": "Rörken",
+   "place": "Jälla, Uppsala kommun",
+   "length": 1249.5,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/rorken.zip",
+   "sha256": "293780a0164615f693f7773a7d482527fc3b8e533784a495f620b6efef42c8db",
+   "size": 4765740
+  },
+  {
+   "id": "skogstorps-motorarena",
+   "name": "Skogstorps Motorarena",
+   "place": "Kläckeberga, Kalmar kommun",
+   "length": 1157.2,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/skogstorps-motorarena.zip",
+   "sha256": "c84f40818c1df08951c12414234efc0c5c4c4708e663b74d47a9c485ebd990e0",
+   "size": 4350755
+  },
+  {
+   "id": "slammermoren-kartbana",
+   "name": "Slammermoren kartbana",
+   "place": "Slammermoren, Piteå kommun",
+   "length": 242.0,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/slammermoren-kartbana.zip",
+   "sha256": "3d7c3df88934526b7d7af1d176c14e34d9e88fba1349937a33a3763c63f3378f",
+   "size": 1176051
+  },
+  {
+   "id": "smk-vasteras-karting",
+   "name": "SMK Västerås Karting",
+   "place": "Västerås, Västerås kommun",
+   "length": 812.7,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/smk-vasteras-karting.zip",
+   "sha256": "9f54717dc50690e5527cde3088c82e0940aa1dedaed50b1eb02e416543407538",
+   "size": 3209190
+  },
+  {
+   "id": "stackbo-kartbana",
+   "name": "Stackbo kartbana",
+   "place": "Stackbo, Gävle kommun",
+   "length": 774.0,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/stackbo-kartbana.zip",
+   "sha256": "b0ad195d7a72650756242166e383f2080d1a107b3c27f4f346fd4377dd3ac129",
+   "size": 3092934
+  },
+  {
+   "id": "storfors-kartbana",
+   "name": "Storfors kartbana",
+   "place": "Storfors, Storfors kommun",
+   "length": 399.2,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/storfors-kartbana.zip",
+   "sha256": "047dc0699c79b666f3f5444e42fcff62d80aacd2eb15fe908596ef284ae563d8",
+   "size": 1623475
+  },
+  {
+   "id": "torparsvangen",
+   "name": "Torparsvängen",
+   "place": "Linköping, Linköpings kommun",
+   "length": 985.1,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/torparsvangen.zip",
+   "sha256": "4c74e2553b01f815f5f4333b3481e497783525d5abaf51e552a4d4e23d75ce71",
+   "size": 3861770
+  },
+  {
+   "id": "trollringen",
+   "name": "Trollringen",
+   "place": "Lycksele kommun",
+   "length": 722.5,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/trollringen.zip",
+   "sha256": "8d4b4a7dda96342c97fb1cc95e943655285f2c6860fd91cfa29e21e7bbec8a5c",
+   "size": 2976975
+  },
+  {
+   "id": "uddevalla-kartbana",
+   "name": "Uddevalla kartbana",
+   "place": "Uddevalla distrikt, Uddevalla kommun",
+   "length": 1097.0,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/uddevalla-kartbana.zip",
+   "sha256": "661a623231ff15f09af4161b856d3ecc6a2e5c39589e85f512ef3ce1bfc6af05",
+   "size": 4209377
+  },
+  {
+   "id": "upplands-vasby-kartbana",
+   "name": "Upplands Väsby kartbana",
+   "place": "Upplands Väsby, Upplands Väsby kommun",
+   "length": 399.9,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/upplands-vasby-kartbana.zip",
+   "sha256": "8aa3e1349dd934d739e4fde72bc546cb5f38bb2a16f682fe99961c0cd623e192",
+   "size": 1767239
+  },
+  {
+   "id": "varbergs-gokart",
+   "name": "Varbergs Gokart",
+   "place": "Trönninge, Varbergs kommun",
+   "length": 430.9,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/varbergs-gokart.zip",
+   "sha256": "d1936906f0f3c83c778618f405562c7757f290b089888e4776180791067a6b7a",
+   "size": 1917362
+  },
+  {
+   "id": "vastervik-kartbana",
+   "name": "Västervik kartbana",
+   "place": "Västervik, Västerviks kommun",
+   "length": 556.4,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/vastervik-kartbana.zip",
+   "sha256": "44fbe1df2ca312bd456960ac2e225db0a1ad5868cceef973a9aa4cbd80a0a95e",
+   "size": 2192185
+  },
+  {
+   "id": "vibble-kartbana",
+   "name": "Vibble kartbana",
+   "place": "Vibble, Gotlands kommun",
+   "length": 194.7,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/vibble-kartbana.zip",
+   "sha256": "e1541395644d200187785345cb5703ec666f9b2d8f7bb27b1b598985f758a73b",
+   "size": 987240
+  },
+  {
+   "id": "vuollerim-kartingring",
+   "name": "Vuollerim Kartingring",
+   "place": "Jokkmokks kommun",
+   "length": 1027.8,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/vuollerim-kartingring.zip",
+   "sha256": "dc189ab50a4bef0bc72dcac83c29dcb26e40e7365532d10b80c58a4e2ad5d56e",
+   "size": 3954676
+  }
+ ]
+}
