@@ -1,0 +1,14 @@
+id = "malsta-kartbana"
+name = "Malsta kartbana"
+short = "Malsta kartbana"
+place = "Malsta, Norrtälje kommun"
+position = [18.614247, 59.76698]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 6.5
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

@@ -1,0 +1,14 @@
+id = "rorken"
+name = "Rörken"
+short = "Rörken"
+place = "Jälla, Uppsala kommun"
+position = [17.744324, 59.924368]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = true
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

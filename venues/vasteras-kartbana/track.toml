@@ -1,0 +1,14 @@
+id = "vasteras-kartbana"
+name = "Västerås kartbana"
+short = "Västerås kartbana"
+place = "Västerås, Västerås kommun"
+position = [16.600137, 59.652269]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 6.5
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

@@ -1,0 +1,14 @@
+id = "asum-ring"
+name = "Åsum ring"
+short = "Åsum ring"
+place = "Kristianstad, Kristianstads kommun"
+position = [14.12232, 55.986363]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = true
+width = 8.0
+width_known = false
+published_length = 1221     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

@@ -1,0 +1,14 @@
+id = "lovsjo-kartbana"
+name = "Lovsjö kartbana"
+short = "Lovsjö kartbana"
+place = "Lovsjö, Jönköpings kommun"
+position = [14.158841, 57.673224]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

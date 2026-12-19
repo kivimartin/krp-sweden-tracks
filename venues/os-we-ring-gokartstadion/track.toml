@@ -1,0 +1,14 @@
+id = "os-we-ring-gokartstadion"
+name = "Ös-We Ring Gokartstadion"
+short = "Ös-We Ring Gokartsta"
+place = "Gullbacken, Sigtuna kommun"
+position = [17.96467, 59.561257]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

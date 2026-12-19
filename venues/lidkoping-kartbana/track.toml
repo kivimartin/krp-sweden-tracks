@@ -1,0 +1,15 @@
+id = "lidkoping-kartbana"
+name = "Lidköping kartbana"
+short = "Lidköping kartbana"
+place = "Lidköping, Lidköpings kommun"
+position = [13.204651, 58.489665]
+
+[build]
+enabled = false
+reason = "the loop crosses itself (bridge or bad data)"
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

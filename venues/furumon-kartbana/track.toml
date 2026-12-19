@@ -1,0 +1,14 @@
+id = "furumon-kartbana"
+name = "Furumon kartbana"
+short = "Furumon kartbana"
+place = "Furumon, Skara kommun"
+position = [13.553123, 58.409499]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = true
+width = 6.5
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

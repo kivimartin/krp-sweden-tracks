@@ -1,0 +1,15 @@
+id = "flotsbro-downhill-cars"
+name = "Flotsbro Downhill Cars"
+short = "Flotsbro Downhill Ca"
+place = "Loviseberg, Huddinge kommun"
+position = [17.882171, 59.229941]
+
+[build]
+enabled = false
+reason = "no closed loop in OpenStreetMap"
+clockwise = true
+direction_known = false
+width = 5.0
+width_known = true
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

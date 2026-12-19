@@ -1,0 +1,14 @@
+id = "uddevalla-kartbana"
+name = "Uddevalla kartbana"
+short = "Uddevalla kartbana"
+place = "Uddevalla distrikt, Uddevalla kommun"
+position = [12.014195, 58.336861]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

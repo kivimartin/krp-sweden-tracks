@@ -1,0 +1,14 @@
+id = "hagaslatt-karting-vaxjo-hyrkart"
+name = "Hagaslätt Karting / Växjö Hyrkart"
+short = "Hagaslätt Karting / "
+place = "Hovmantorp, Lessebo kommun"
+position = [15.157343, 56.809213]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

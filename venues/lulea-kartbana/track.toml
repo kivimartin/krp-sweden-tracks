@@ -1,0 +1,14 @@
+id = "lulea-kartbana"
+name = "Luleå kartbana"
+short = "Luleå kartbana"
+place = "Luleå, Luleå kommun"
+position = [22.092858, 65.563399]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = true
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

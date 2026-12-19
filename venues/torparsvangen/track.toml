@@ -1,0 +1,14 @@
+id = "torparsvangen"
+name = "Torparsvängen"
+short = "Torparsvängen"
+place = "Linköping, Linköpings kommun"
+position = [15.720724, 58.393764]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

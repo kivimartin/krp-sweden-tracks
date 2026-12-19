@@ -1,0 +1,15 @@
+id = "trosen"
+name = "Trösen"
+short = "Trösen"
+place = "Mörtbäcken, Karlskoga kommun"
+position = [14.515621, 59.382817]
+
+[build]
+enabled = false
+reason = "the loop found belongs to the car circuit beside the kart track"
+clockwise = true
+direction_known = false
+width = 10.0
+width_known = true
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

@@ -1,0 +1,14 @@
+id = "vibble-kartbana"
+name = "Vibble kartbana"
+short = "Vibble kartbana"
+place = "Vibble, Gotlands kommun"
+position = [18.245901, 57.611605]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = true
+width = 6.5
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

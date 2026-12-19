@@ -1,0 +1,15 @@
+id = "norrkoping-kartbana"
+name = "Norrköping kartbana"
+short = "Norrköping kartbana"
+place = "Norrköping, Norrköpings kommun"
+position = [16.081004, 58.567777]
+
+[build]
+enabled = false
+reason = "the real circuit crosses itself; only its pit loop was found"
+clockwise = false
+direction_known = true
+width = 6.5
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

@@ -1,0 +1,14 @@
+id = "norra-stenarmen-kartbana"
+name = "Norra Stenarmen kartbana"
+short = "Norra Stenarmen kart"
+place = "Norra Stenarmen, Piteå kommun"
+position = [21.528876, 65.238362]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 6.5
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

@@ -1,0 +1,14 @@
+id = "vastervik-kartbana"
+name = "Västervik kartbana"
+short = "Västervik kartbana"
+place = "Västervik, Västerviks kommun"
+position = [16.62344, 57.744339]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

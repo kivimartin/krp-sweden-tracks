@@ -1,0 +1,14 @@
+id = "vuollerim-kartingring"
+name = "Vuollerim Kartingring"
+short = "Vuollerim Kartingrin"
+place = "Jokkmokks kommun"
+position = [20.400321, 66.496376]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

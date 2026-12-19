@@ -1,0 +1,15 @@
+id = "raceland-gokart"
+name = "Raceland Gokart"
+short = "Raceland Gokart"
+place = "Norrköping, Norrköpings kommun"
+position = [16.239721, 58.593351]
+
+[build]
+enabled = false
+reason = "several tracks share the site; the kart circuit must be picked by hand"
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

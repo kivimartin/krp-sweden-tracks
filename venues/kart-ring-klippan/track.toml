@@ -1,0 +1,14 @@
+id = "kart-ring-klippan"
+name = "Kart Ring Klippan"
+short = "Kart Ring Klippan"
+place = "Östra Ljungby, Klippans kommun"
+position = [13.032732, 56.184138]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = true
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

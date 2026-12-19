@@ -1,0 +1,14 @@
+id = "enkoping-kartbana"
+name = "Enköping kartbana"
+short = "Enköping kartbana"
+place = "Enköping, Enköpings kommun"
+position = [17.050595, 59.653547]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = true
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

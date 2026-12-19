@@ -1,0 +1,14 @@
+id = "fabodarna-kartbana"
+name = "Fäbodarna kartbana"
+short = "Fäbodarna kartbana"
+place = "Fäbodarna, Skellefteå kommun"
+position = [21.161264, 64.744359]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = true
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

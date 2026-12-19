@@ -1,0 +1,14 @@
+id = "varbergs-gokart"
+name = "Varbergs Gokart"
+short = "Varbergs Gokart"
+place = "Trönninge, Varbergs kommun"
+position = [12.300558, 57.12671]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 6.5
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

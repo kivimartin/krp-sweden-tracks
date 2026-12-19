@@ -1,0 +1,14 @@
+id = "slammermoren-kartbana"
+name = "Slammermoren kartbana"
+short = "Slammermoren kartban"
+place = "Slammermoren, Piteå kommun"
+position = [21.508886, 65.229625]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 6.5
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

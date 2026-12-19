@@ -1,0 +1,14 @@
+id = "kiruna-kartbana"
+name = "Kiruna kartbana"
+short = "Kiruna kartbana"
+place = "Kiruna kommun"
+position = [20.240675, 67.787253]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

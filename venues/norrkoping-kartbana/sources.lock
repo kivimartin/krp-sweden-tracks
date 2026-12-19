@@ -1,0 +1,45 @@
+{
+ "openstreetmap": {
+  "ways": [
+   297339947,
+   430404636,
+   430404653
+  ],
+  "licence": "© OpenStreetMap contributors, ODbL 1.0"
+ },
+ "lidar": [
+  {
+   "id": "20c012-64900_5625_25",
+   "date": "2020-02-03",
+   "density": 0.64,
+   "href": "https://dl1.lantmateriet.se/hojd/data/pointcloud/sls/20c012/y20c012-64900_5625_25.copc.laz"
+  }
+ ],
+ "orthophoto": [
+  {
+   "id": "o64900_5625_25_mr25",
+   "date": "2025-07-01",
+   "gsd": 0.16,
+   "bands": "rgbi",
+   "href": "https://dl1.lantmateriet.se/bild/data/orto/se0_16m_sweref/2025_L2/o64900_5625_25_mr25.tif"
+  },
+  {
+   "id": "o64900_5625_25_mr23",
+   "date": "2023-04-21",
+   "gsd": 0.16,
+   "bands": "rgbi",
+   "href": "https://dl1.lantmateriet.se/bild/data/orto/se0_16m_sweref/2023_L2/o64900_5625_25_mr23.tif"
+  },
+  {
+   "id": "o64900_5625_25_mr21",
+   "date": "2021-06-21",
+   "gsd": 0.16,
+   "bands": "rgbi",
+   "href": "https://dl1.lantmateriet.se/bild/data/orto/se0_16m_sweref/2021_L2/o64900_5625_25_mr21.tif"
+  }
+ ],
+ "lantmateriet_licence": "© Lantmäteriet, CC BY 4.0, processed",
+ "used": [
+  "openstreetmap"
+ ]
+}

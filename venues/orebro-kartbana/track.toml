@@ -1,0 +1,14 @@
+id = "orebro-kartbana"
+name = "Örebro kartbana"
+short = "Örebro kartbana"
+place = "Örebro, Örebro kommun"
+position = [15.058086, 59.231942]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

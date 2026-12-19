@@ -1,0 +1,15 @@
+id = "hedemora-gokart"
+name = "Hedemora Gokart"
+short = "Hedemora Gokart"
+place = "Hedemora, Hedemora kommun"
+position = [15.947303, 60.306979]
+
+[build]
+enabled = false
+reason = "two separate circuits are mapped; the kart circuit must be picked by hand"
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

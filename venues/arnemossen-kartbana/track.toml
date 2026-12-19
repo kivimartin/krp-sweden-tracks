@@ -1,0 +1,14 @@
+id = "arnemossen-kartbana"
+name = "Arnemossen kartbana"
+short = "Arnemossen kartbana"
+place = "Arnemossen, Götene kommun"
+position = [13.391305, 58.547215]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 6.5
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

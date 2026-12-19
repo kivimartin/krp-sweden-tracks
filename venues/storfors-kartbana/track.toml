@@ -1,0 +1,14 @@
+id = "storfors-kartbana"
+name = "Storfors kartbana"
+short = "Storfors kartbana"
+place = "Storfors, Storfors kommun"
+position = [14.301566, 59.526129]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = true
+width = 6.5
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

@@ -1,0 +1,14 @@
+id = "stackbo-kartbana"
+name = "Stackbo kartbana"
+short = "Stackbo kartbana"
+place = "Stackbo, Gävle kommun"
+position = [16.97674, 60.596508]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 8.0
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

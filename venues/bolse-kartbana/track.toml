@@ -1,0 +1,14 @@
+id = "bolse-kartbana"
+name = "Bölse kartbana"
+short = "Bölse kartbana"
+place = "Bölse, Falkenbergs kommun"
+position = [12.409469, 56.937209]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = false
+width = 6.5
+width_known = false
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong
