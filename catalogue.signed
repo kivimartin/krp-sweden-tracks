@@ -1,4 +1,4 @@
-dOdXHIVhL8JTOiFuFEx5eD+FhNRQBUZP62Sop337wkHTW9BzHs27F0CnUinROgwValAjWkDyJ+DpR+yxQqOuAw==
+y8WiDwSD3+Z/TJ0JKmBtIU0fNs2DebA82LEh25mtLyDJH6Nrxv9uU20fxVJEGfccQv0rlcIMxVuKd5gCByKVCA==
 {
  "app": {
   "version": "1.0.0",
@@ -26,6 +26,26 @@ dOdXHIVhL8JTOiFuFEx5eD+FhNRQBUZP62Sop337wkHTW9BzHs27F0CnUinROgwValAjWkDyJ+DpR+yx
    "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/asum-ring.zip",
    "sha256": "6a367c48a2371a9b19c4e800be020e7a7741159a09345e6ffc008ce875be08b8",
    "size": 4826761
+  },
+  {
+   "id": "asum-ring-snow",
+   "name": "marshals.cfg",
+   "place": "Kristianstad, Kristianstads kommun",
+   "length": 1248.8,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.3.0/asum-ring-snow.zip",
+   "sha256": "1f19cb9490f9ad646dbaefdf0c7a04b57ad6d3a9ae6965547855773ba93c9ce5",
+   "size": 7705726
+  },
+  {
+   "id": "asum-ring-snow-loose",
+   "name": "marshals.cfg",
+   "place": "Kristianstad, Kristianstads kommun",
+   "length": 1248.8,
+   "tier": "T1",
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.3.0/asum-ring-snow-loose.zip",
+   "sha256": "e2a2fb688000dcf03776bb052af45f14840b5d10f26c0f1068aefaa240880fbe",
+   "size": 8045820
   },
   {
    "id": "bergringen",

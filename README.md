@@ -76,6 +76,13 @@ Every track has its real layout; the rest is assumed for now.
 | Örebro kartbana | Örebro, Örebro kommun | 295 m | assumed | assumed |
 | Ös-We Ring Gokartstadion | Gullbacken, Sigtuna kommun | 658 m | assumed | assumed |
 
+## Snow versions
+
+Ploughed snowbanks, buried kerbs and winter light. KRP has no real snow surface, so grip is an approximation.
+
+- marshals.cfg
+- marshals.cfg
+
 ## Not included yet
 
 - Flotsbro Downhill Cars: no closed loop in OpenStreetMap
