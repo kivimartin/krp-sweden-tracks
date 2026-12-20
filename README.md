@@ -1,4 +1,4 @@
-# Swedish kart tracks for Kart Racing Pro
+# Switchback: Swedish kart tracks for Kart Racing Pro
 
 48 Swedish kart circuits for [Kart Racing Pro](https://www.kartracing-pro.com), generated from open map data.
 
@@ -6,7 +6,7 @@
 
 ## Install
 
-**[Download KRP-Tracks.exe](https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.4.0/KRP-Tracks.exe)**, put it anywhere you like, such as the desktop, and open it. Tick the tracks you want and press Install selected.
+**[Download Switchback KRP Track Builder](https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.5.0/Switchback-KRP-Track-Builder.exe)**, put it anywhere you like, such as the desktop, and open it. Tick the tracks you want and press Install selected.
 
 Each time you open it, it updates itself and every track you installed.
 

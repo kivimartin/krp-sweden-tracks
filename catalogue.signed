@@ -1,16 +1,16 @@
-SfrtOaWgXLz8A0wbxeZHmNY/pJamhsn5iRHjZCPBr2+WxBkRMEnqQy+xPACDy/nRMZtWDX0qaqfca72UK6GuBQ==
+Bw3pix9i6u7NK6AAUjaMjwe6NmtbqFkb6zqtVYcgy/s9wyiMGXCmexQVTRxUFCszq4xN1zWGqul7e8adcOcxAw==
 {
  "app": {
-  "version": "1.1.0",
-  "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.4.0/KRP-Tracks.exe",
-  "sha256": "57f1a2d743f527f1b9b5b74da708415fd6b1e68d00c0d84df45cb4715fe0aa54",
-  "size": 10368512
+  "version": "1.2.0",
+  "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.5.0/Switchback-KRP-Track-Builder.exe",
+  "sha256": "fe987fa5b26892660cabb8cbc8ae336717e71589b92f4d8e6bf917fcb26ae16b",
+  "size": 10504704
  },
  "builder": {
   "source": {
-   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.4.0/krp-builder.zip",
-   "sha256": "dac535273b5c254cc43e85e5c0e35b386c1cdc471eca50dbef4f3c0fdad4ca4b",
-   "size": 267785
+   "url": "https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.5.0/krp-builder.zip",
+   "sha256": "61cda3f0693aca1b13adab1a6233e73f41c0ffc2049220875a6ac060747786ec",
+   "size": 271163
   },
   "uv": {
    "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip",
