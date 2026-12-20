@@ -1,14 +1,20 @@
 # Swedish kart tracks for Kart Racing Pro
 
-47 Swedish kart circuits for [Kart Racing Pro](https://www.kartracing-pro.com), generated from open map data.
+48 Swedish kart circuits for [Kart Racing Pro](https://www.kartracing-pro.com), generated from open map data.
 
 ![All circuits](overview.png)
 
 ## Install
 
-**[Download KRP-Tracks.exe](https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.2.0/KRP-Tracks.exe)**, put it anywhere you like, such as the desktop, and open it. Tick the tracks you want and press Install selected.
+**[Download KRP-Tracks.exe](https://github.com/kivimartin/krp-sweden-tracks/releases/download/v0.4.0/KRP-Tracks.exe)**, put it anywhere you like, such as the desktop, and open it. Tick the tracks you want and press Install selected.
 
 Each time you open it, it updates itself and every track you installed.
+
+Kart Racing Pro does not have to be installed yet. Tracks installed before the game are completed the first time you open the app with the game in place.
+
+## Build tracks yourself
+
+Press **Build tracks...** in the app, tick the tracks you want, and choose summer or snow. With a free [Geotorget](https://geotorget.lantmateriet.se) account, the builder can measure real height from Lantmäteriet's lidar. Your login is kept in Windows' Credential Manager and sent only to Lantmäteriet. The first start downloads about 600 MB.
 
 Windows may say "Windows protected your PC" the first time, because the app is new and has no paid certificate. Choose **More info**, then **Run anyway**.
 
@@ -20,7 +26,8 @@ Every track has its real layout; the rest is assumed for now.
 
 - Flat, with no elevation or banking.
 - Width is assumed (8 m, or 6.5 m for short circuits) unless the map states it.
-- Kerbs, start line, grid and pit positions are placed by rule.
+- Kerbs, tyre barriers, start line, grid and pit positions are placed by rule.
+- Buildings, fences and woods stand where OpenStreetMap shows them. Their heights, and single trees in a wood, are estimated.
 - Driving direction is assumed clockwise unless the map states it.
 - No groove or drying-line simulation.
 
@@ -31,6 +38,8 @@ Every track has its real layout; the rest is assumed for now.
 | Arnemossen kartbana | Arnemossen, Götene kommun | 466 m | assumed | assumed |
 | Bergringen | Svenstavik, Bergs kommun | 938 m | assumed | assumed |
 | Blåkulla Gokart | Laholm, Laholms kommun | 720 m | assumed | assumed |
+| Borlänge hyrkart (Amsberg) | Amsberg, Borlänge kommun | 455 m | from map | from map |
+| Borlänge kartbana (Amsberg) | Amsberg, Borlänge kommun | 826 m | from map | from map |
 | Bredviksbanan | Tösse, Åmåls kommun | 566 m | from map | assumed |
 | Bölse kartbana | Bölse, Falkenbergs kommun | 302 m | assumed | assumed |
 | Enköping kartbana | Enköping, Enköpings kommun | 767 m | assumed | from map |
@@ -49,7 +58,6 @@ Every track has its real layout; the rest is assumed for now.
 | Kart Ring Klippan | Östra Ljungby, Klippans kommun | 993 m | from map | assumed |
 | Kiruna kartbana | Kiruna kommun | 1033 m | assumed | assumed |
 | Knösta kartbana | Knösta, Hudiksvalls kommun | 512 m | assumed | assumed |
-| Koppslagårdarna kartbana | Koppslagårdarna, Borlänge kommun | 455 m | from map | from map |
 | Lockarps gocartsbana | Oxie, Malmö kommun | 1207 m | assumed | assumed |
 | Lovsjö kartbana | Lovsjö, Jönköpings kommun | 714 m | assumed | assumed |
 | Luleå kartbana | Luleå, Luleå kommun | 681 m | from map | assumed |
@@ -80,8 +88,8 @@ Every track has its real layout; the rest is assumed for now.
 
 Ploughed snowbanks, buried kerbs and winter light. KRP has no real snow surface, so grip is an approximation.
 
-- marshals.cfg
-- marshals.cfg
+- Åsum ring (loose snow)
+- Åsum ring (snow)
 
 ## Not included yet
 
@@ -101,4 +109,4 @@ The app accepts only a track list signed with the publisher's key, and checks ev
 
 `venues/` holds the source data for each circuit. [INDEX.md](INDEX.md) shows which venues can be upgraded to measured height and width.
 
-Credits and licences: [LICENSES.md](LICENSES.md). Layouts © OpenStreetMap contributors, ODbL 1.0.
+Credits and licences: [LICENSES.md](LICENSES.md). Layouts and surroundings © OpenStreetMap contributors, ODbL 1.0.

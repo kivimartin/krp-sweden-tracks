@@ -1,7 +1,7 @@
 id = "koppslagardarna-kartbana"
-name = "Koppslagårdarna kartbana"
-short = "Koppslagårdarna kart"
-place = "Koppslagårdarna, Borlänge kommun"
+name = "Borlänge hyrkart (Amsberg)"
+short = "Borlänge hyrkart"
+place = "Amsberg, Borlänge kommun"
 position = [15.30784, 60.543129]
 
 [build]

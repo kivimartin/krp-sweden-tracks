@@ -48,10 +48,11 @@ Score 0-100: how ready a venue is for a measured build. Sources: OpenStreetMap (
 | 89 | Stackbo kartbana (`stackbo-kartbana`) | Stackbo, Gävle kommun | 768 | 2021-04-11 | 0.7 | 2025-06-01 | 0.16 |
 | 89 | Rättviks gokartbana (`rattviks-gokartbana`) | Rättvik, Rättviks kommun | 1204 | 2020-11-05 | 0.65 | 2024-05-15 | 0.16 |
 | 89 | Enköping kartbana (`enkoping-kartbana`) | Enköping, Enköpings kommun | 761 | 2021-03-20 | 0.66 | 2025-04-24 | 0.16 |
+| 88 | Borlänge kartbana (Amsberg) (`borlange-kartbana`) | Koppslagårdarna, Borlänge kommun | 817 | 2020-11-12 | 0.66 | 2024-05-10 | 0.16 |
 | 88 | Hedemora Gokart (`hedemora-gokart`) | Hedemora, Hedemora kommun | 957 | 2021-04-17 | 0.76 | 2024-05-11 | 0.16 |
 | 87 | Mora hyrkart (`mora-hyrkart`) | Mora, Mora kommun | 819 | 2020-09-03 | 0.61 | 2024-05-16 | 0.16 |
 | 86 | Upplands Väsby kartbana (`upplands-vasby-kartbana`) | Upplands Väsby, Upplands Väsby kommun | 398 | 2021-03-23 | 0.67 | 2025-05-31 | 0.16 |
-| 86 | Koppslagårdarna kartbana (`koppslagardarna-kartbana`) | Koppslagårdarna, Borlänge kommun | 439 | 2020-11-12 | 0.66 | 2024-05-10 | 0.16 |
+| 86 | Borlänge hyrkart (Amsberg) (`koppslagardarna-kartbana`) | Koppslagårdarna, Borlänge kommun | 439 | 2020-11-12 | 0.66 | 2024-05-10 | 0.16 |
 | 86 | Raceland Gokart (`raceland-gokart`) | Norrköping, Norrköpings kommun | 1770 | 2020-02-03 | 0.64 | 2025-07-01 | 0.16 |
 | 86 | Rörken (`rorken`) | Jälla, Uppsala kommun | 1229 | 2021-04-17 | 0.64 | 2025-06-14 | 0.16 |
 | 80 | Trollringen (`trollringen`) | Lycksele kommun | 722 | 2021-07-21 | 0.66 | 2026-07-13 | 0.4 |

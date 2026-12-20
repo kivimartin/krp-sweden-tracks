@@ -1,0 +1,111 @@
+{
+"type": "FeatureCollection",
+"attribution": "© OpenStreetMap contributors, ODbL 1.0",
+"features": [
+{
+"type": "Feature",
+"id": "way/132148320",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+17.0557005,
+61.7910218
+],
+[
+17.0556826,
+61.7909786
+],
+[
+17.0554871,
+61.7909968
+],
+[
+17.055505,
+61.7910399
+],
+[
+17.0557005,
+61.7910218
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/132148321",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+17.0555781,
+61.7908028
+],
+[
+17.0555642,
+61.7907495
+],
+[
+17.0554387,
+61.7907569
+],
+[
+17.0554527,
+61.7908101
+],
+[
+17.0555781,
+61.7908028
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/132148323",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+17.055422,
+61.7910523
+],
+[
+17.0554036,
+61.7909976
+],
+[
+17.0552326,
+61.7910104
+],
+[
+17.055251,
+61.7910652
+],
+[
+17.055422,
+61.7910523
+]
+]
+]
+}
+}
+]
+}

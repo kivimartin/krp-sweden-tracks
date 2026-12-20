@@ -1,0 +1,14 @@
+id = "borlange-kartbana"
+name = "Borlänge kartbana (Amsberg)"
+short = "Borlänge kartbana"
+place = "Amsberg, Borlänge kommun"
+position = [15.311272, 60.544495]
+
+[build]
+enabled = true
+clockwise = true
+direction_known = true
+width = 10.0
+width_known = true
+# published_length = 0     # metres, checked against the build when set
+# start = [lon, lat]       # start of the main straight, when the guess is wrong

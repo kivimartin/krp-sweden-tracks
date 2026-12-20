@@ -1,0 +1,85 @@
+{
+"type": "FeatureCollection",
+"attribution": "© OpenStreetMap contributors, ODbL 1.0",
+"features": [
+{
+"type": "Feature",
+"id": "way/1550231693",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+15.3127222,
+60.5455657
+],
+[
+15.3122915,
+60.5454692
+],
+[
+15.3122208,
+60.5455455
+],
+[
+15.3125002,
+60.5456082
+],
+[
+15.3123456,
+60.545775
+],
+[
+15.3124969,
+60.5458089
+],
+[
+15.3127222,
+60.5455657
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/365776859",
+"properties": {
+"kind": "building",
+"building": "yes",
+"building:levels": "2"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+15.3115121,
+60.5447626
+],
+[
+15.3116589,
+60.5447835
+],
+[
+15.3116862,
+60.544737
+],
+[
+15.3115394,
+60.5447161
+],
+[
+15.3115121,
+60.5447626
+]
+]
+]
+}
+}
+]
+}

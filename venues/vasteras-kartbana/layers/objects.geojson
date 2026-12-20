@@ -1,0 +1,40 @@
+{
+"type": "FeatureCollection",
+"attribution": "© OpenStreetMap contributors, ODbL 1.0",
+"features": [
+{
+"type": "Feature",
+"id": "way/93772078",
+"properties": {
+"kind": "wood"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+16.601023,
+59.6511942
+],
+[
+16.5981131,
+59.6511942
+],
+[
+16.5981131,
+59.6515669
+],
+[
+16.6002117,
+59.6518154
+],
+[
+16.601023,
+59.6511942
+]
+]
+]
+}
+}
+]
+}

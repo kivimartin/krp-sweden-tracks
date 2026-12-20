@@ -1,0 +1,946 @@
+{
+"type": "FeatureCollection",
+"attribution": "© OpenStreetMap contributors, ODbL 1.0",
+"features": [
+{
+"type": "Feature",
+"id": "way/255615478",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.509802,
+59.3807777
+],
+[
+14.5098322,
+59.3806952
+],
+[
+14.5095791,
+59.3806712
+],
+[
+14.5095489,
+59.3807536
+],
+[
+14.509802,
+59.3807777
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/255615483",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.5094759,
+59.3808738
+],
+[
+14.5095117,
+59.3807941
+],
+[
+14.5092114,
+59.3807592
+],
+[
+14.5091756,
+59.3808389
+],
+[
+14.5094759,
+59.3808738
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/334494032",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.5094799,
+59.3848596
+],
+[
+14.5094942,
+59.3848016
+],
+[
+14.5094174,
+59.3847968
+],
+[
+14.5094031,
+59.3848547
+],
+[
+14.5094799,
+59.3848596
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/334494038",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.5134035,
+59.3839052
+],
+[
+14.5137661,
+59.3839237
+],
+[
+14.5137827,
+59.3838396
+],
+[
+14.5134201,
+59.3838211
+],
+[
+14.5134035,
+59.3839052
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/334494080",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.5093202,
+59.3848427
+],
+[
+14.5093344,
+59.3847848
+],
+[
+14.5092576,
+59.3847799
+],
+[
+14.5092434,
+59.3848378
+],
+[
+14.5093202,
+59.3848427
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/334494106",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.5091623,
+59.3848331
+],
+[
+14.5091765,
+59.3847752
+],
+[
+14.5090997,
+59.3847703
+],
+[
+14.5090855,
+59.3848282
+],
+[
+14.5091623,
+59.3848331
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/334494116",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.5109597,
+59.3838555
+],
+[
+14.5112921,
+59.3838725
+],
+[
+14.511309,
+59.3837869
+],
+[
+14.5109766,
+59.3837699
+],
+[
+14.5109597,
+59.3838555
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/334494152",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.513652,
+59.3840201
+],
+[
+14.5136358,
+59.384102
+],
+[
+14.5140207,
+59.3841217
+],
+[
+14.5140368,
+59.3840398
+],
+[
+14.513652,
+59.3840201
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/334494157",
+"properties": {
+"kind": "building",
+"building": "yes"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.5120826,
+59.383809
+],
+[
+14.5121456,
+59.3838123
+],
+[
+14.5121387,
+59.3838473
+],
+[
+14.5133078,
+59.3839071
+],
+[
+14.5133255,
+59.3838172
+],
+[
+14.5120934,
+59.3837542
+],
+[
+14.5120826,
+59.383809
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097158",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5093633,
+59.3828394
+],
+[
+14.5106668,
+59.3834295
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097160",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5091755,
+59.3825416
+],
+[
+14.5093633,
+59.3827711
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097425",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5140196,
+59.3811209
+],
+[
+14.5132525,
+59.3811427
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097426",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5168842,
+59.3835415
+],
+[
+14.5173026,
+59.3833039
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097427",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.509728,
+59.3814569
+],
+[
+14.5113749,
+59.3815772
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097428",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.520473,
+59.3836645
+],
+[
+14.5205159,
+59.3836863
+],
+[
+14.5211221,
+59.383741
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097429",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5178712,
+59.3839049
+],
+[
+14.5179249,
+59.3838858
+],
+[
+14.5204301,
+59.3840251
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097431",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5110155,
+59.383506
+],
+[
+14.5113588,
+59.383506
+],
+[
+14.511729,
+59.3835251
+],
+[
+14.5138747,
+59.3836126
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097432",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5157737,
+59.3834924
+],
+[
+14.5169164,
+59.3835798
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097433",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5222405,
+59.3840955
+],
+[
+14.5219101,
+59.3840918
+],
+[
+14.5205736,
+59.3840391
+],
+[
+14.5204133,
+59.3840419
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097434",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5132042,
+59.3810826
+],
+[
+14.5124379,
+59.3810264
+],
+[
+14.5117558,
+59.3810143
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097435",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5114339,
+59.3815853
+],
+[
+14.5115841,
+59.3815526
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097436",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5139069,
+59.3831864
+],
+[
+14.5149047,
+59.3833093
+],
+[
+14.5156665,
+59.3834896
+],
+[
+14.5157094,
+59.3835224
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097437",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5152909,
+59.3837437
+],
+[
+14.5178122,
+59.3838776
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097438",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5117933,
+59.3815853
+],
+[
+14.5115949,
+59.3815717
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097439",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5223344,
+59.3840961
+],
+[
+14.5229326,
+59.3839664
+],
+[
+14.5229915,
+59.3835197
+],
+[
+14.5228333,
+59.3833667
+],
+[
+14.5226241,
+59.3832246
+],
+[
+14.5222647,
+59.3830662
+],
+[
+14.5221252,
+59.3829869
+],
+[
+14.5215244,
+59.3826509
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097440",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5115412,
+59.3809487
+],
+[
+14.5117397,
+59.3814624
+],
+[
+14.5118148,
+59.3814952
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/435097459",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5144576,
+59.3834338
+],
+[
+14.5151936,
+59.3835382
+],
+[
+14.5156542,
+59.3835638
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/599045998",
+"properties": {
+"kind": "building",
+"building": "grandstand"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.5088923,
+59.382601
+],
+[
+14.5088115,
+59.3826269
+],
+[
+14.5091335,
+59.3828876
+],
+[
+14.5092142,
+59.3828617
+],
+[
+14.5088923,
+59.382601
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/599046001",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5143782,
+59.3834544
+],
+[
+14.5135092,
+59.3833369
+],
+[
+14.5130593,
+59.383213
+],
+[
+14.5130404,
+59.383226
+],
+[
+14.5128773,
+59.3831686
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/599046002",
+"properties": {
+"kind": "building",
+"building": "grandstand"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.5096304,
+59.3831841
+],
+[
+14.510211,
+59.383433
+],
+[
+14.5102933,
+59.3833832
+],
+[
+14.5097128,
+59.3831343
+],
+[
+14.5096304,
+59.3831841
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/599046064",
+"properties": {
+"kind": "building",
+"building": "grandstand"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.5153224,
+59.3838724
+],
+[
+14.5169156,
+59.3839462
+],
+[
+14.5169317,
+59.3838997
+],
+[
+14.5153224,
+59.3838178
+],
+[
+14.5153224,
+59.3838724
+]
+]
+]
+}
+},
+{
+"type": "Feature",
+"id": "way/695043572",
+"properties": {
+"kind": "barrier",
+"barrier": "wall"
+},
+"geometry": {
+"type": "LineString",
+"coordinates": [
+[
+14.5111781,
+59.3835715
+],
+[
+14.5111003,
+59.3835688
+],
+[
+14.5109153,
+59.3835947
+],
+[
+14.5108938,
+59.383566
+],
+[
+14.5107382,
+59.3834964
+]
+]
+}
+}
+]
+}

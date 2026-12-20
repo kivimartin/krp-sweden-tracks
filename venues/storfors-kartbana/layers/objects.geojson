@@ -1,0 +1,42 @@
+{
+"type": "FeatureCollection",
+"attribution": "© OpenStreetMap contributors, ODbL 1.0",
+"features": [
+{
+"type": "Feature",
+"id": "way/536342615",
+"properties": {
+"kind": "building",
+"building": "yes",
+"name": "Storfors Motorklubb"
+},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[
+14.3004948,
+59.5264612
+],
+[
+14.3006578,
+59.5264615
+],
+[
+14.3006587,
+59.526322
+],
+[
+14.3004956,
+59.5263218
+],
+[
+14.3004948,
+59.5264612
+]
+]
+]
+}
+}
+]
+}
